@@ -1,0 +1,7 @@
+# robots.txt for shahabahreini.github.io (covers every project site under this host)
+User-agent: *
+Allow: /
+
+Sitemap: https://shahabahreini.github.io/YOLOMatic/sitemap.xml
+Sitemap: https://shahabahreini.github.io/yadavar-privacy/sitemap.xml
+Sitemap: https://shahabahreini.github.io/English-Persian-Dictionary/sitemap.xml
