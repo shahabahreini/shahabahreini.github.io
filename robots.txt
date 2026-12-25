@@ -5,3 +5,4 @@ Allow: /
 Sitemap: https://shahabahreini.github.io/YOLOMatic/sitemap.xml
 Sitemap: https://shahabahreini.github.io/yadavar-privacy/sitemap.xml
 Sitemap: https://shahabahreini.github.io/English-Persian-Dictionary/sitemap.xml
+Sitemap: https://shahabahreini.github.io/ai-rescue-usb/sitemap.xml
